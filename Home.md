@@ -20,7 +20,7 @@ Real time torrent
 ## Установка и использование
 1. Ставим libtorrent [отсюда](https://drive.google.com/open?id=0BzPKzVS9yva1WEpLbmxrYjJNT28&authuser=0) (исправленная версия пакета, другие источники содержат критическую для нашего проекта ошибку)
 2. Ставим [deluge](http://dev.deluge-torrent.org/wiki/Download)
-3. Ставим и запускаем наш [плагин](https://drive.google.com/file/d/0BzPKzVS9yva1Y3VWaDQzaDExa3c/view?usp=sharing) для deluge
-4. Собираем [виртуальную файловую систему](https://github.com/SergeyKrivohatskiy/real_time_torrent/tree/master/fuse_callbacks) (follow instruction, ignore python demo)
-5. Запускаем vfs - `run.sh [source_folder] [destination_folder]`. source_folder - директория в которую загружаются торренты, destination_folder - директория из которой можно будет использовать файлы до их загрузки
+3. Собираем [виртуальную файловую систему](https://github.com/SergeyKrivohatskiy/real_time_torrent/tree/master/fuse_callbacks) (follow instruction, ignore python demo)
+4. Запускаем vfs - `run.sh [source_folder] [destination_folder]`. source_folder - директория в которую загружаются торренты, destination_folder - директория из которой можно будет использовать файлы до их загрузки
+5. Ставим и запускаем наш [плагин](https://drive.google.com/file/d/0BzPKzVS9yva1Y3VWaDQzaDExa3c/view?usp=sharing) для deluge
 6. Use it.
